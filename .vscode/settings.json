@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "${workspaceFolder:aulanatural_local}/backend/database/aulanatural.sqlite",
+            "name": "Aula Natural"
+        }
+    ]
+}

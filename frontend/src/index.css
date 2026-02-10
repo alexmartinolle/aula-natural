@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+/* Custom color utilities */
+.bg-aula-green { background-color: #4CAF50; }
+.bg-aula-orange { background-color: #FFA756; }
+.bg-aula-beige { background-color: #FAF5F0; }
+.bg-aula-gray { background-color: #F2F2F2; }
+.bg-aula-mint { background-color: #81C784; }
+.bg-aula-red { background-color: #E57373; }
+.bg-aula-dark { background-color: #333333; }
+
+.text-aula-green { color: #4CAF50; }
+.text-aula-orange { color: #FFA756; }
+.text-aula-beige { color: #8B7355; }
+.text-aula-gray { color: #666666; }
+.text-aula-medium { color: #666666; }
+.text-aula-mint { color: #81C784; }
+.text-aula-red { color: #E57373; }
+.text-aula-dark { color: #333333; }
+
+.hover\:bg-aula-green:hover { background-color: #4CAF50; }
+.hover\:bg-aula-orange:hover { background-color: #FFA756; }
+.hover\:bg-aula-red:hover { background-color: #E57373; }
+
+.hover\:text-aula-green:hover { color: #4CAF50; }
+.hover\:text-aula-orange:hover { color: #FFA756; }
+.hover\:text-aula-red:hover { color: #E57373; }
+
+.focus\:ring-aula-green:focus { box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1); }
+.focus\:border-aula-green:focus { border-color: #4CAF50; }
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #333333;
+  background-color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Merriweather, serif;
+}
+
+.btn-primary {
+  padding: 0.75rem 1.5rem;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #45a049;
+}
+
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  background-color: #FFA756;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #e89640;
+}
+
+.btn-danger {
+  padding: 0.75rem 1.5rem;
+  background-color: #E57373;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-danger:hover {
+  background-color: #ef5350;
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
